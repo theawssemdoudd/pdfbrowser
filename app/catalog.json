@@ -1,0 +1,611 @@
+[
+  {
+    "slug": "pdf-compress",
+    "title": "Compress PDF",
+    "ar": "ضغط ملف PDF",
+    "subtitle": "Shrink file size with low, medium, or high presets",
+    "ar_subtitle": "تقليل حجم ملف PDF بثلاث مستويات ضغط ذكية",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pdf",
+    "group": "pdf_tools",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-merge",
+    "title": "Merge PDFs",
+    "ar": "دمج ملفات PDF",
+    "subtitle": "Combine multiple PDF documents in order",
+    "ar_subtitle": "دمج عدة ملفات PDF في مستند واحد مرتب",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pdf",
+    "group": "pdf_tools",
+    "multiple": true,
+    "min": 2
+  },
+  {
+    "slug": "pdf-split",
+    "title": "Split PDF",
+    "ar": "تقسيم ملف PDF",
+    "subtitle": "Split by page ranges or into separate pages",
+    "ar_subtitle": "تقسيم المستند حسب نطاق الصفحات أو صفحة بصفحة",
+    "ext": [
+      "pdf"
+    ],
+    "out": "zip",
+    "group": "pdf_tools",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-extract-pages",
+    "title": "Extract Pages",
+    "ar": "استخراج صفحات محددة",
+    "subtitle": "Save only selected pages (e.g. 1,3,5-8)",
+    "ar_subtitle": "حفظ صفحات معينة فقط مثل 1,3,5-8",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pdf",
+    "group": "pdf_tools",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-ocr",
+    "title": "OCR Searchable PDF",
+    "ar": "تحويل PDF ممسوح إلى نص قابل للبحث",
+    "subtitle": "Arabic & English text recognition via Tesseract",
+    "ar_subtitle": "التعرف الضوئي على النصوص العربية والإنجليزية",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pdf",
+    "group": "pdf_tools",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-extract-images",
+    "title": "Extract PDF Images",
+    "ar": "استخراج الصور من PDF",
+    "subtitle": "Pull all embedded images into a ZIP archive",
+    "ar_subtitle": "استخراج جميع الصور المضمنة داخل ملف ZIP",
+    "ext": [
+      "pdf"
+    ],
+    "out": "zip",
+    "group": "pdf_tools",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "images-to-pdf",
+    "title": "Images / Scan → PDF",
+    "ar": "تحويل الصور إلى PDF",
+    "subtitle": "Combine JPG, PNG, WEBP, HEIC into a multi-page PDF",
+    "ar_subtitle": "تحويل صورة أو عدة صور إلى ملف PDF منظم",
+    "ext": [
+      "jpg",
+      "jpeg",
+      "png",
+      "webp",
+      "heic",
+      "heif",
+      "tiff",
+      "tif",
+      "bmp",
+      "gif",
+      "svg"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": true,
+    "min": 1
+  },
+  {
+    "slug": "word-to-pdf",
+    "title": "Word → PDF",
+    "ar": "Word إلى PDF",
+    "subtitle": "Convert DOC & DOCX documents preserving layout",
+    "ar_subtitle": "تحويل مستندات وورد DOC و DOCX مع الحفاظ على التنسيق",
+    "ext": [
+      "doc",
+      "docx"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "excel-to-pdf",
+    "title": "Excel → PDF",
+    "ar": "Excel إلى PDF",
+    "subtitle": "Convert XLS & XLSX spreadsheets to printable PDF",
+    "ar_subtitle": "تحويل جداول إكسل XLS و XLSX إلى PDF",
+    "ext": [
+      "xls",
+      "xlsx"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "powerpoint-to-pdf",
+    "title": "PowerPoint → PDF",
+    "ar": "PowerPoint إلى PDF",
+    "subtitle": "Convert PPT & PPTX slides to PDF",
+    "ar_subtitle": "تحويل عروض باوربوينت PPT و PPTX إلى PDF",
+    "ext": [
+      "ppt",
+      "pptx"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "jpg-to-pdf",
+    "title": "JPG → PDF",
+    "ar": "JPG إلى PDF",
+    "subtitle": "Convert one or more JPG photos into PDF",
+    "ar_subtitle": "تحويل صور JPG إلى ملف PDF",
+    "ext": [
+      "jpg",
+      "jpeg"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": true,
+    "min": 1
+  },
+  {
+    "slug": "png-to-pdf",
+    "title": "PNG → PDF",
+    "ar": "PNG إلى PDF",
+    "subtitle": "Convert PNG graphics or screenshots to PDF",
+    "ar_subtitle": "تحويل صور PNG ولقطات الشاشة إلى PDF",
+    "ext": [
+      "png"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": true,
+    "min": 1
+  },
+  {
+    "slug": "webp-to-pdf",
+    "title": "WEBP → PDF",
+    "ar": "WEBP إلى PDF",
+    "subtitle": "Convert WEBP images into PDF pages",
+    "ar_subtitle": "تحويل صور WEBP إلى صفحات PDF",
+    "ext": [
+      "webp"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": true,
+    "min": 1
+  },
+  {
+    "slug": "heic-to-pdf",
+    "title": "HEIC → PDF",
+    "ar": "HEIC إلى PDF",
+    "subtitle": "Convert Apple HEIC/HEIF photos to PDF",
+    "ar_subtitle": "تحويل صور الآيفون HEIC إلى ملف PDF",
+    "ext": [
+      "heic",
+      "heif"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": true,
+    "min": 1
+  },
+  {
+    "slug": "txt-to-pdf",
+    "title": "TXT → PDF",
+    "ar": "نص TXT إلى PDF",
+    "subtitle": "Turn plain text files into formatted PDF pages",
+    "ar_subtitle": "تحويل الملفات النصية إلى صفحات PDF مرتبة",
+    "ext": [
+      "txt"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "markdown-to-pdf",
+    "title": "Markdown → PDF",
+    "ar": "Markdown إلى PDF",
+    "subtitle": "Render MD tables & code blocks into PDF",
+    "ar_subtitle": "تحويل ملفات Markdown مع الجداول والأكواد إلى PDF",
+    "ext": [
+      "md",
+      "markdown"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "html-to-pdf",
+    "title": "HTML → PDF",
+    "ar": "HTML إلى PDF",
+    "subtitle": "Convert HTML web pages to PDF",
+    "ar_subtitle": "تحويل صفحات الويب HTML إلى PDF",
+    "ext": [
+      "html",
+      "htm"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "csv-to-pdf",
+    "title": "CSV → PDF",
+    "ar": "CSV إلى PDF",
+    "subtitle": "Export CSV data sheets as PDF",
+    "ar_subtitle": "تصدير جداول CSV إلى مستند PDF",
+    "ext": [
+      "csv"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "rtf-to-pdf",
+    "title": "RTF → PDF",
+    "ar": "RTF إلى PDF",
+    "subtitle": "Convert Rich Text documents to PDF",
+    "ar_subtitle": "تحويل مستندات RTF إلى PDF",
+    "ext": [
+      "rtf"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "epub-to-pdf",
+    "title": "EPUB → PDF",
+    "ar": "كتاب EPUB إلى PDF",
+    "subtitle": "Convert e-books to printable PDF via Calibre",
+    "ar_subtitle": "تحويل الكتب الإلكترونية EPUB إلى PDF",
+    "ext": [
+      "epub"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "svg-to-pdf",
+    "title": "SVG → PDF",
+    "ar": "SVG إلى PDF",
+    "subtitle": "Convert scalable vector graphics to PDF",
+    "ar_subtitle": "تحويل الرسوم المتجهة SVG إلى PDF",
+    "ext": [
+      "svg"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "odt-to-pdf",
+    "title": "ODT / ODS / ODP → PDF",
+    "ar": "ملفات OpenDocument إلى PDF",
+    "subtitle": "Convert LibreOffice ODT text documents to PDF",
+    "ar_subtitle": "تحويل مستندات LibreOffice المفتوحة إلى PDF",
+    "ext": [
+      "odt"
+    ],
+    "out": "pdf",
+    "group": "to_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-word",
+    "title": "PDF → Word (DOCX)",
+    "ar": "PDF إلى Word",
+    "subtitle": "Convert PDF into an editable DOCX document",
+    "ar_subtitle": "تحويل ملف PDF إلى مستند Word قابل للتعديل",
+    "ext": [
+      "pdf"
+    ],
+    "out": "docx",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-excel",
+    "title": "PDF → Excel (XLSX)",
+    "ar": "PDF إلى Excel",
+    "subtitle": "Extract PDF tables directly into Excel sheets",
+    "ar_subtitle": "استخراج الجداول من PDF إلى ملف Excel",
+    "ext": [
+      "pdf"
+    ],
+    "out": "xlsx",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-powerpoint",
+    "title": "PDF → PowerPoint (PPTX)",
+    "ar": "PDF إلى PowerPoint",
+    "subtitle": "Convert PDF pages into presentation slides",
+    "ar_subtitle": "تحويل صفحات PDF إلى شرائح باوربوينت",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pptx",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-jpg",
+    "title": "PDF → JPG",
+    "ar": "PDF إلى صور JPG",
+    "subtitle": "Render PDF pages as crisp JPG images",
+    "ar_subtitle": "تحويل صفحات PDF إلى صور JPG عالية الجودة",
+    "ext": [
+      "pdf"
+    ],
+    "out": "jpg",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-png",
+    "title": "PDF → PNG",
+    "ar": "PDF إلى صور PNG",
+    "subtitle": "Render PDF pages as lossless PNG images",
+    "ar_subtitle": "تحويل صفحات PDF إلى صور PNG بدون فقدان جودة",
+    "ext": [
+      "pdf"
+    ],
+    "out": "png",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-webp",
+    "title": "PDF → WEBP",
+    "ar": "PDF إلى صور WEBP",
+    "subtitle": "Render PDF pages as lightweight WEBP images",
+    "ar_subtitle": "تحويل صفحات PDF إلى صور WEBP خفيفة الحجم",
+    "ext": [
+      "pdf"
+    ],
+    "out": "webp",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-txt",
+    "title": "PDF → TXT",
+    "ar": "استخراج النص (PDF → TXT)",
+    "subtitle": "Extract plain text from all PDF pages",
+    "ar_subtitle": "استخراج جميع النصوص من ملف PDF",
+    "ext": [
+      "pdf"
+    ],
+    "out": "txt",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-csv",
+    "title": "PDF → CSV (Tables)",
+    "ar": "جداول PDF إلى CSV",
+    "subtitle": "Extract tables as UTF-8 BOM CSV for Excel Arabic",
+    "ar_subtitle": "استخراج الجداول بصيغة CSV متوافقة مع العربية في Excel",
+    "ext": [
+      "pdf"
+    ],
+    "out": "csv",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-html",
+    "title": "PDF → HTML",
+    "ar": "PDF إلى HTML",
+    "subtitle": "Convert PDF text pages into clean HTML sections",
+    "ar_subtitle": "تحويل محتوى PDF إلى صفحة HTML منظمة",
+    "ext": [
+      "pdf"
+    ],
+    "out": "html",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-epub",
+    "title": "PDF → EPUB",
+    "ar": "PDF إلى كتاب EPUB",
+    "subtitle": "Convert PDF into an e-reader friendly EPUB book",
+    "ar_subtitle": "تحويل ملف PDF إلى كتاب إلكتروني EPUB",
+    "ext": [
+      "pdf"
+    ],
+    "out": "epub",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-pdfa",
+    "title": "PDF → PDF/A",
+    "ar": "PDF إلى PDF/A للأرشفة",
+    "subtitle": "Convert to archival ISO PDF/A-2 standard",
+    "ar_subtitle": "تحويل الملف إلى معيار الأرشفة الرسمي PDF/A",
+    "ext": [
+      "pdf"
+    ],
+    "out": "pdf",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "pdf-to-rtf",
+    "title": "PDF → RTF",
+    "ar": "PDF إلى RTF",
+    "subtitle": "Export PDF text to Rich Text Format",
+    "ar_subtitle": "تصدير نصوص PDF إلى صيغة RTF",
+    "ext": [
+      "pdf"
+    ],
+    "out": "rtf",
+    "group": "from_pdf",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "png-to-jpg",
+    "title": "PNG → JPG",
+    "ar": "PNG إلى JPG",
+    "subtitle": "Convert transparent PNG to compact JPG",
+    "ar_subtitle": "تحويل صور PNG إلى JPG بحجم أصغر",
+    "ext": [
+      "png"
+    ],
+    "out": "jpg",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "jpg-to-png",
+    "title": "JPG → PNG",
+    "ar": "JPG إلى PNG",
+    "subtitle": "Convert JPG photos to lossless PNG",
+    "ar_subtitle": "تحويل صور JPG إلى صيغة PNG",
+    "ext": [
+      "jpg",
+      "jpeg"
+    ],
+    "out": "png",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "webp-to-jpg",
+    "title": "WEBP → JPG",
+    "ar": "WEBP إلى JPG",
+    "subtitle": "Convert web WEBP images to universal JPG",
+    "ar_subtitle": "تحويل صور الويب WEBP إلى JPG",
+    "ext": [
+      "webp"
+    ],
+    "out": "jpg",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "jpg-to-webp",
+    "title": "JPG → WEBP",
+    "ar": "JPG إلى WEBP",
+    "subtitle": "Shrink JPG photos into modern WEBP format",
+    "ar_subtitle": "تحويل صور JPG إلى صيغة WEBP الحديثة",
+    "ext": [
+      "jpg",
+      "jpeg"
+    ],
+    "out": "webp",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "heic-to-jpg",
+    "title": "HEIC → JPG",
+    "ar": "HEIC إلى JPG",
+    "subtitle": "Convert iPhone HEIC photos to standard JPG",
+    "ar_subtitle": "تحويل صور الآيفون HEIC إلى JPG",
+    "ext": [
+      "heic",
+      "heif"
+    ],
+    "out": "jpg",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "heic-to-png",
+    "title": "HEIC → PNG",
+    "ar": "HEIC إلى PNG",
+    "subtitle": "Convert HEIC photos to lossless PNG",
+    "ar_subtitle": "تحويل صور HEIC إلى PNG",
+    "ext": [
+      "heic",
+      "heif"
+    ],
+    "out": "png",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "svg-to-png",
+    "title": "SVG → PNG",
+    "ar": "SVG إلى PNG",
+    "subtitle": "Rasterize vector SVG graphics to crisp PNG",
+    "ar_subtitle": "تحويل رسوم SVG المتجهة إلى PNG",
+    "ext": [
+      "svg"
+    ],
+    "out": "png",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  },
+  {
+    "slug": "svg-to-jpg",
+    "title": "SVG → JPG",
+    "ar": "SVG إلى JPG",
+    "subtitle": "Rasterize vector SVG graphics to JPG",
+    "ar_subtitle": "تحويل رسوم SVG المتجهة إلى JPG",
+    "ext": [
+      "svg"
+    ],
+    "out": "jpg",
+    "group": "images",
+    "multiple": false,
+    "min": 1
+  }
+]
